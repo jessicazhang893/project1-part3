@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    }
+
+body {
+    margin:0;
+    background-image: url(71la0q4p4qo21.jpg);
+    }
+
+h1 {
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: line-through;
+    color:darkgoldenrod;
+    }
+
+img.one {
+    height: 40%;
+    width: 40%;
+    }
+
+.collapsible-left {
+    margin-left: 20px;
+    font-size: 50px;
+    color: dimgray;
+    }
+.collapsible-center {
+    margin-left: 420px;
+    font-size: 50px;
+    color: dimgray;
+    }
+.collapsible-right {
+    margin-left: 820px;
+    font-size: 50px;
+    color: dimgray;
+    }
+summary {
+    font-size: 120px;
+    }
